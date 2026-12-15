@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>拾简</title>
+    <link>https://zmfqq223.github.io/</link>
+    <description>zmfqq223 的个人博客 —— 记录生活、阅读与思考。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://zmfqq223.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>慢下来，是一种能力</title>
+      <link>https://zmfqq223.github.io/posts/slow-down.html</link>
+      <guid isPermaLink="true">https://zmfqq223.github.io/posts/slow-down.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
+      <description>我们总在追赶什么，却很少停下来问一句：这一切真的有必要吗？</description>
+    </item>
+    <item>
+      <title>我的极简数字生活</title>
+      <link>https://zmfqq223.github.io/posts/minimal-digital-life.html</link>
+      <guid isPermaLink="true">https://zmfqq223.github.io/posts/minimal-digital-life.html</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 +0800</pubDate>
+      <description>删掉多余的 App，关掉不必要的通知之后，世界安静了很多。</description>
+    </item>
+    <item>
+      <title>读书笔记：少即是多</title>
+      <link>https://zmfqq223.github.io/posts/less-is-more.html</link>
+      <guid isPermaLink="true">https://zmfqq223.github.io/posts/less-is-more.html</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 +0800</pubDate>
+      <description>真正的富足，不是拥有更多，而是需要得更少。</description>
+    </item>
+    <item>
+      <title>把博客当作一座花园</title>
+      <link>https://zmfqq223.github.io/posts/blog-as-garden.html</link>
+      <guid isPermaLink="true">https://zmfqq223.github.io/posts/blog-as-garden.html</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 +0800</pubDate>
+      <description>写作不是一次性完成的作品，而是持续照料的过程。</description>
+    </item>
+  </channel>
+</rss>
